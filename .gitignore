@@ -1,0 +1,14 @@
+﻿backend/venv/
+__pycache__/
+*.pyc
+.gradle/
+.idea/caches/
+.idea/workspace.xml
+.idea/navEditor.xml
+app/build/
+build/
+local.properties
+
+backend/.env
+
+.env
